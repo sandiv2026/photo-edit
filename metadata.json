@@ -1,0 +1,5 @@
+{
+  "name": "Square Crop & Caption",
+  "description": "Upload any photo and crop it to a high-quality 1080x1080px square with customizable text overlays.",
+  "requestFramePermissions": []
+}
